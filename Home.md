@@ -1,4 +1,4 @@
-## # Sistema de gerenciamento de empréstimos e reservas de livros online // Desenvolvido em Java
+##  Sistema de gerenciamento de empréstimos e reservas de livros online // Desenvolvido em Java
 
 Este projeto procura da melhor forma possível, uma integração mais eficaz
 entre os usuários e a biblioteca. Desde a invenção da prensa pelo alemão Johann
